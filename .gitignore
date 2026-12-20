@@ -1,0 +1,9 @@
+.env
+volvo_xc40_austin.json
+volvo_xc40_austin.csv
+car_scout.db
+scan_state.json
+matches.json
+matches.csv
+__pycache__/
+*.pyc
